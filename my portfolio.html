@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Portfolio</title>
+
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial;
+            background: #f4f4f4;
+        }
+
+        header {
+            background: #333;
+            color: white;
+            text-align: center;
+            padding: 20px;
+        }
+
+        nav {
+            display: flex;
+            justify-content: center;
+            background: #555;
+        }
+
+        nav a {
+            color: white;
+            padding: 14px 20px;
+            text-decoration: none;
+        }
+
+        nav a:hover {
+            background: #000;
+        }
+
+        section {
+            padding: 20px;
+            margin: 10px;
+            background: white;
+            border-radius: 10px;
+        }
+
+        .container {
+            display: flex;
+            flex-wrap: wrap;
+        }
+
+        .box {
+            flex: 1;
+            min-width: 250px;
+            margin: 10px;
+            padding: 20px;
+            background: #eee;
+            border-radius: 10px;
+        }
+
+        button {
+            padding: 10px 20px;
+            background: #333;
+            color: white;
+            border: none;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background: #000;
+        }
+
+        /* Responsive */
+        @media(max-width: 600px) {
+            nav {
+                flex-direction: column;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <h1>My Portfolio</h1>
+    <p>Hello, I'm Uday sai 👋</p>
+    <p>Tech Aspirant</p>
+</header>
+
+<nav>
+    <a href="#home">Home</a>
+    <a href="#about">About</a>
+    <a href="#skills">Skills</a>
+    <a href="#projects">Projects</a>
+    <a href="#contact">Contact</a>
+</nav>
+
+<section id="home">
+    <h2>Home</h2>
+    <p>Welcome to my personal portfolio website</p>
+</section>
+
+<section id="about">
+    <h2>About Me</h2>
+    <p>I am a full stack developer learning frontend and backend development</p>
+</section>
+
+<section id="skills">
+    <h2>Skills</h2>
+    <div class="container">
+        <div class="box">HTML</div>
+        <div class="box">CSS</div>
+        <div class="box">JavaScript</div>
+        <div class="box">Python</p></div>
+        <div class="box">Java</P></div>
+    </div>
+</section>
+
+<section id="projects">
+    <h2>Projects</h2>
+    <p>Coming soon...</p>
+</section>
+
+<section id="contact">
+    <h2>Contact Me</h2>
+    <p>Email: udaysai7925@gmail.com</p>
+    <p>mobile no: 9550576805
+    <button onclick="showMessage()">Click Me</button>
+</section>
+
+<script>
+    function showMessage() {
+        alert("Thanks for visiting my portfolio!");
+    }
+</script>
+
+</body>
+</html>
